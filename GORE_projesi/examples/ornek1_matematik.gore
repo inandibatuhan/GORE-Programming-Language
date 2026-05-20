@@ -1,0 +1,6 @@
+net fiyat = 500;
+net indirim = 150;
+net son_fiyat = fiyat - indirim;
+
+yazla("Urunun indirimli fiyati:");
+yazla(son_fiyat);

@@ -1,0 +1,12 @@
+net vize_notu = 40;
+net final_notu = 70;
+net toplam = vize_notu + final_notu;
+
+yazla("Toplam Notunuz:");
+yazla(toplam);
+
+sa (toplam > 49) {
+    yazla("Tebrikler, dersi gectiniz!");
+} elsa {
+    yazla("Maalesef dersten kaldiniz.");
+}

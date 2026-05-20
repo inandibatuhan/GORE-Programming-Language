@@ -1,0 +1,10 @@
+net sayac = 1;
+
+yazla("GORE dilinde sayim basliyor:");
+
+dönme (sayac < 6) {
+    yazla(sayac);
+    sayac = sayac + 1;
+}
+
+yazla("Sayim bitti!");
